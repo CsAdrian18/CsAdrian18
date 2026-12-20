@@ -1,0 +1,6 @@
+# Local working prompts, audits, and scratch notes — never publish to public profile repo
+GitHub_Profile_Prompt.md
+docs/
+*.log
+.DS_Store
+Thumbs.db
