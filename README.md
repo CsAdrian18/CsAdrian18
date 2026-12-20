@@ -18,7 +18,7 @@ I work in IT and identity access by day, and spend my evenings building security
 ### Currently building
 
 - **[Sentinel ID](https://github.com/CsAdrian18/sentinel-id)** — Read-only Microsoft Entra ID posture auditor (Python + Microsoft Graph) covering MFA registration gaps, stale accounts, privileged role sprawl, guest hygiene, and Conditional Access policies. *(Working MVP in demo mode; expanding live test-tenant checks)*
-- **MajorHub** — Privacy-first iOS app (React Native / Expo) for comparing college majors, tuition, and earnings outcomes using federal College Scorecard and BLS data, with zero user accounts required. *(In progress — preparing public showcase repo & App Store release)*
+- **[MajorHub](https://github.com/CsAdrian18/majorhub-showcase)** — Privacy-first iOS app (React Native / Expo) for comparing college majors, tuition, and earnings outcomes using federal College Scorecard and BLS data, with zero user accounts required. *(In progress — architecture showcase live; preparing App Store release)*
 - **Tolu** — Local voice assistant on a Raspberry Pi 4 with a custom wake word (`openWakeWord`), local speech pipeline, and a home-server Ollama LLM over the LAN so voice audio never leaves the room. *(Working prototype at home — sanitizing docs for public release)*
 - **[Entra ID Provisioning](https://github.com/CsAdrian18/entra-user-provisioning)** & **[Offboarding](https://github.com/CsAdrian18/entra-user-offboarding)** — Repeatable PowerShell + Microsoft Graph scripts for CSV-driven Joiner/Leaver lifecycle operations with audit logging. *(Working — tested against sandbox data)*
 
